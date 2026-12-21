@@ -38,7 +38,7 @@ It features a modern dark-gradient card interface, strict date boundaries preven
 ## Tech Stack
 
 | Layer | Technologies | Details |
-| :--- | :--- | :--- |
+|---|---|---|
 | **Structure** | Semantic HTML5 | Clean input wrappers, accessible labels, meta tags |
 | **Styling** | Modern CSS3 | Linear gradients, Flexbox, custom form controls, media queries |
 | **Logic** | Vanilla JavaScript (ES6+) | Native Date object manipulation, calendar math, DOM event handling |
@@ -50,7 +50,6 @@ It features a modern dark-gradient card interface, strict date boundaries preven
 
 ```text
 age-calculator/
-├── .gitignore         # Git ignore configuration
 ├── index.html         # Application layout and input container
 ├── LICENSE            # MIT open-source license
 ├── preview.png        # High-resolution application preview screenshot
@@ -66,18 +65,22 @@ age-calculator/
 No build tools or package installations are required.
 
 ### 1. Clone the repository
+
 ```bash
 git clone https://github.com/syedabsar99/age-calculator.git
 ```
 
 ### 2. Open locally
+
 Launch `index.html` directly in your web browser:
+
 ```bash
 cd age-calculator
 start index.html
 ```
 
 Or run via any static web server:
+
 ```bash
 npx serve .
 # or
@@ -93,8 +96,8 @@ python -m http.server 8080
 - **Education**: Bachelor of Computer Applications (BCA), Chandigarh University (8.35 SGPA)
 - **Portfolio**: [syedabsar99.github.io/portfolio](https://syedabsar99.github.io/portfolio/)
 - **GitHub**: [@syedabsar99](https://github.com/syedabsar99)
-- **LinkedIn**: [linkedin.com/in/syed-noor-ul-absar-7b6408365](https://www.linkedin.com/in/syed-noor-ul-absar-7b6408365/)
-- **Email**: syedabsar99@gmail.com
+- **LinkedIn**: [linkedin.com/in/syednoorulabsar](https://www.linkedin.com/in/syednoorulabsar/)
+- **Email**: [syedabsar99@gmail.com](mailto:syedabsar99@gmail.com)
 
 ---
 
